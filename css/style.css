@@ -1,0 +1,391 @@
+body{
+    background-color: rgb(245, 245, 245);
+}
+.navbar{
+    background-color: black;
+}
+.nav-item {
+    color: #fff;
+    position: relative;
+}
+.nav-item::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background-color: #fff;
+    transition: width .5s;
+}
+
+.nav-item:hover::after {
+    width: 100%;
+}
+.navbar, .navbar-brand, .navbar-nav, .nav-link{
+    color: rgb(255, 255, 255);
+    text-transform: capitalize;
+    /* width: 200px; */
+    font-size: 20px;
+    line-height: 34px;
+    font-weight: 600;
+}
+.navbar, .navbar-brand, .navbar-nav, .nav-link:hover{
+    color: #fff;
+}
+.list{
+    color: #fff;
+}
+/* header */
+#headr {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6)), url(../img/header.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    color: #fff;
+    /* position: relative; */
+}
+.header-caption{
+    height: 100%;
+}
+
+
+.header-caption h1 {
+    font-size: 72px;
+    line-height: 82px;
+    font-weight: 600;
+}
+
+.header-caption span {
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 60px;
+}
+
+.header-caption {
+    text-transform: capitalize;
+}
+/* about */
+.about-me-info .header-of-seaction h2 {
+    font-size: 32px;
+    line-height: 38px;
+    font-weight: 500;
+    position: relative;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+.about-me-info .header-of-seaction h2::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    width: 80px;
+    left: 0;
+    background-color: #0078FF;
+    height: 4px;
+}
+.about-me-info p {
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 300;
+    color: rgb(78, 78, 78);
+}
+.about-me-cv span {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: rgb(78, 78, 78);
+}
+.cv-container{
+    background-color: rgb(255, 255, 255);
+}
+/* Services */
+#Services h2 {
+    font-size: 48px;
+    line-height: 58px;
+    font-weight: 700;
+    text-transform: uppercase;
+
+}
+.card:hover .item i {
+    background-color: #0078FF;
+    color: #fff;
+    border: 10px solid #CDE1F8;
+}
+.card .item i {
+    font-size: 35px;
+    border: 10px solid #0078FF;
+    border-radius: 50%;
+    transition: all .5s ease-in;
+
+}
+.card h5 {
+    font-size: 22px;
+    line-height: 27px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.card p {
+    line-height: 24px;
+    font-weight: 400;
+    padding: 17px;
+}
+/* counter */
+#counter{
+    background-image: linear-gradient(rgba(40, 133, 255, 0.7), rgba(40, 133, 255, 0.9)), url(../img/counters-bg.jpg);
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+#counter .info i {
+    
+    font-size: 32px;
+    padding: 25px;
+    border: 10px solid #cde1f8;
+    border-radius: 50%;
+}
+#counter .container{
+    height: 100%;
+}
+#counter .info{
+    color: white;
+}
+@media screen and (max-width: 760px){
+    #counter{
+        height: 750px;
+    }
+    #counter .container{
+       flex-direction: column;
+    }
+    #counter .info i{
+        margin-top: 10px;
+    }
+}
+/* Portfolio */
+#Portfolio h2 {
+    font-size: 48px;
+    line-height: 58px;
+    font-weight: 700;
+    text-transform: uppercase;
+
+}
+#Portfolio .container .card:hover img {
+    scale: 1.1;
+}
+#Portfolio .container .card img {
+    transition: all 0.5s ease-in;
+
+}
+#Portfolio .container .card span{
+    color: #0078FF;
+}
+/* feedback */
+#feedback{
+    background-image: linear-gradient(rgba(40, 133, 255, 0.7), rgba(40, 133, 255, .9)), url(../img/overlay-bg.jpg);
+    height: 400px;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+/* blog */
+
+#blog a{
+text-decoration: none;
+color: rgba(33, 37, 41, 0.75);
+}
+#blog h2 {
+    font-size: 48px;
+    line-height: 58px;
+    font-weight: 700;
+    text-transform: uppercase;
+
+}
+#blog a:hover {
+    color: #0078FF;
+}
+#blog h5:hover {
+    color: #0078FF;
+}
+#blog h5{
+    cursor: pointer;
+}
+/* contact */
+.glopal{
+
+    height: 550px;
+    background-image: linear-gradient(#2885ffb3, rgba(40, 133, 255, .6)), url(../img/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.glopal .container {
+    background-color: #fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    height: 95%;
+    column-gap: 20px;
+    width: 95%;
+}
+#contact,#Get-in-Touch{
+    width: 50%;
+    padding: 10px;
+}
+#contact{
+    padding-left: 10px;
+    position: relative;
+}
+#contact .header-of-seaction{
+    padding: 0;
+}
+input,textarea{
+    width: 100%;
+    padding: 15px;
+    border: 1px solid rgb(219, 221, 224);
+    margin-top: 10px;
+}
+input:focus , textarea:focus{
+    border-color: #0078FF;
+    outline: none;
+    box-shadow: rgba(3, 102, 214, 0.3) 0px 0px 0px 3px;
+}
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.ok{
+    background-color: #0078FF;
+    cursor: pointer;
+    color: #fff;
+    font-size: 19px;
+    line-height: 29px;
+    font-weight: 400;
+    transition: all 0.5s;
+    box-sizing: border-box;
+}
+.ok:hover{
+    background-color: rgb(49, 146, 255);
+    box-shadow: rgba(3, 102, 214, 0.3) 0px 0px 0px 3px;
+    
+}
+#contact .header-of-seaction {
+    padding-top: 0px;
+    text-align: start;
+
+}
+
+#contact .header-of-seaction h2 {
+    font-size: 32px;
+    line-height: 38px;
+    font-weight: 500;
+    position: relative;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+
+#contact .header-of-seaction h2::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    width: 80px;
+    left: 0;
+    background-color: #0078FF;
+    height: 4px;
+}
+#Get-in-Touch .header-of-seaction {
+    padding-top: 0px;
+    text-align: start;
+
+}
+
+#Get-in-Touch .header-of-seaction h2 {
+    font-size: 32px;
+    line-height: 38px;
+    font-weight: 500;
+    position: relative;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+
+#Get-in-Touch .header-of-seaction h2::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    width: 80px;
+    left: 0;
+    background-color: #0078FF;
+    height: 4px;
+}
+.get-list{
+    padding: 20px;
+   
+}
+.get-list li {
+    line-height: 32px;
+    font-weight: 400;
+    font-size: 18px;
+    color: rgb(78, 78, 78)
+    ;
+}
+
+.get-list i {
+    color: #0078FF;
+
+}
+.get-info p {
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 300;
+}
+.social span{
+    padding: 10px;
+}
+.social span i {
+    color: #000;
+    font-size: 20px;
+    border: 4px solid #0078FF;
+   
+    transition: all 0.5s;
+}
+.social span i:hover{
+    background-color: #0078FF;
+    box-shadow: rgba(3, 102, 214, 0.3) 0px 0px 0px 3px;
+    color: #ffffff;
+}
+@media screen and (max-width:991px) {
+    .glopal{
+        height: 1200px;
+    }
+    .glopal .container {
+        display: block;
+        height: auto;
+    }
+    #contact,#Get-in-Touch{
+        width: 100%;
+    }
+}
+/*****footer***/
+.footer{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(0, 98, 211);
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+.footer p {
+    padding-top: 10px;
+    color: #fff;
+    line-height: 24px;
+    font-weight: 400;
+}
+.footer p span{
+    font-weight: 700;
+}
